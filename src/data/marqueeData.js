@@ -1,0 +1,15 @@
+export const backBandItems = [
+  'RAPID DEPLOYMENT',
+  'TRAINED VOLUNTEERS',
+  'COMMUNITY PREPAREDNESS',
+  'NEPAL HIMALAYAS',
+  '24/7 EMERGENCY RESPONSE',
+];
+
+export const frontBandItems = [
+  'SEARCH & RESCUE',
+  'DISASTER RELIEF',
+  'FIRST AID',
+  'FLOOD RESPONSE',
+  'EARTHQUAKE RESPONSE',
+];

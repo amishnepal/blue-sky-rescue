@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* ===== Custom theme ===== */
+@theme {
+  --color-navy: #0B2545;
+  --color-orange: #FF6B1A;
+  --color-orange-dark: #e85d0f;
+  --color-bg: #F5F8FC;
+  --color-gray-nav: #374151;
+  --color-border-light: #e5e7eb;
+
+  --font-heading: 'Poppins', sans-serif;
+  --font-heading-alt: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* ===== Global base styles ===== */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* ===== Marquee keyframes ===== */
+@keyframes marquee-left {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+
+@keyframes marquee-right {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+@utility animate-marquee-left {
+  animation: marquee-left var(--marquee-speed, 25s) linear infinite;
+}
+
+@utility animate-marquee-right {
+  animation: marquee-right var(--marquee-speed, 25s) linear infinite;
+}
