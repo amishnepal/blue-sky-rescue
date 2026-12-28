@@ -31,6 +31,7 @@ function Stats() {
       aria-label="Key statistics"
     >
       <div className="max-w-[1152px] mx-auto px-10 max-lg:px-6 max-sm:px-5">
+        <h2 className="sr-only">Our Impact — Nepal Rescue Operations in Numbers</h2>
         <div className="grid grid-cols-4 gap-6 max-lg:grid-cols-2 max-[480px]:grid-cols-1">
           {statsData.map((stat) => (
             <StatCard

@@ -11,7 +11,7 @@ export const ourWorksData = [
     dateTime: '2015-04-25',
     location: 'Gorkha and surrounding districts',
     title: 'Nepal Earthquake 2015',
-    description: 'Response to the 7.8 magnitude earthquake.',
+    description: 'Rapid disaster response and rescue operation during the devastating 7.8 magnitude earthquake — search and rescue, medical aid, and relief distribution across affected districts.',
     services: [
       { label: 'Search and Rescue', icon: 'search' },
       { label: 'Medical Aid', icon: 'medical' },
@@ -27,7 +27,7 @@ export const ourWorksData = [
     dateTime: '2026-08-26',
     location: 'Rasuwa and downstream districts',
     title: 'Bhotekoshi Flood 2026',
-    description: 'Response to the devastating Bhotekoshi River flood.',
+    description: 'Emergency flood rescue and evacuation operations along the Bhotekoshi River — swift deployment of search teams, boat rescue, and humanitarian relief support.',
     services: [
       { label: 'Search Operations', icon: 'compass' },
       { label: 'Evacuation', icon: 'boat' },

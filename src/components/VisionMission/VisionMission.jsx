@@ -20,7 +20,7 @@ function VisionMission() {
               Our Vision, Mission &amp; Core Values
             </h2>
             <p className="font-body text-lg text-slate-500 mt-3 max-w-[610px]">
-              Grounded in preparedness and driven by local volunteers across every province of Nepal.
+              Building a disaster-resilient Nepal through trained rescue volunteers, rapid emergency response, and community preparedness programs across every province.
             </p>
           </div>
 

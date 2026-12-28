@@ -87,7 +87,7 @@ export default function Documents() {
             Documents
           </h2>
           <p className="text-gray-500 max-w-xl mx-auto">
-            Official registration certificates and organizational documents of Blue Sky Rescue Nepal.
+            Official registration certificates, organizational policies, and legal documents of Blue Sky Rescue Nepal — Nepal's trusted volunteer rescue organization.
           </p>
         </div>
 
