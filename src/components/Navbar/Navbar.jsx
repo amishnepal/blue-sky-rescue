@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { navLinks } from '../../data/navLinks';
+import bsrnLogo from '../../assets/bsrn-logo.png';
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -53,15 +54,7 @@ function Navbar() {
 
         {/* Logo */}
         <a href="#home" className="flex items-center gap-2 shrink-0 no-underline" onClick={() => handleLinkClick('#home')}>
-          <div className="w-10 h-10 shrink-0 max-lg:w-9 max-lg:h-9 max-sm:w-[34px] max-sm:h-[34px]" aria-hidden="true">
-            <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" className="w-full h-full block">
-              <rect width="40" height="40" rx="8" fill="#0B2545" />
-              <path d="M8 30L15 16L22 30H8Z" fill="#4A90D9" opacity="0.7" />
-              <path d="M16 30L24 14L32 30H16Z" fill="#6BB5FF" opacity="0.8" />
-              <circle cx="30" cy="12" r="4" fill="#FF6B1A" opacity="0.9" />
-              <path d="M6 26Q20 22 34 26" stroke="#fff" strokeWidth="1.2" fill="none" opacity="0.5" />
-            </svg>
-          </div>
+          <img src={bsrnLogo} alt="Blue Sky Rescue Nepal logo" className="w-10 h-10 shrink-0 max-lg:w-9 max-lg:h-9 max-sm:w-[34px] max-sm:h-[34px] object-contain" />
           <span className="font-heading text-lg font-semibold text-navy whitespace-nowrap leading-tight max-lg:text-[17px] max-sm:text-[16px] max-[379px]:text-sm">
             Blue Sky Rescue Nepal
           </span>
