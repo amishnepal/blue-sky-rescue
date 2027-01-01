@@ -98,11 +98,13 @@ function WorkModal({ work, onClose }) {
                 {gallery.videos.map((vid, i) => (
                   <video
                     key={i}
-                    src={vid}
                     controls
+                    playsInline
                     className="w-full rounded-lg"
                     preload="metadata"
-                  />
+                  >
+                    <source src={vid} type="video/mp4" />
+                  </video>
                 ))}
               </div>
             </>
