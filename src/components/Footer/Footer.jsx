@@ -28,16 +28,6 @@ function EmailIcon() {
   );
 }
 
-function AsteriskIcon() {
-  return (
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4 shrink-0" aria-hidden="true">
-      <line x1="12" y1="2" x2="12" y2="22" />
-      <line x1="4.93" y1="4.93" x2="19.07" y2="19.07" />
-      <line x1="19.07" y1="4.93" x2="4.93" y2="19.07" />
-    </svg>
-  );
-}
-
 export default function Footer() {
   return (
     <footer className="bg-[#081B33] text-white">
@@ -101,10 +91,6 @@ export default function Footer() {
                 <span className="text-blue-400"><EmailIcon /></span>
                 {contactInfo.email}
               </a>
-              <span className="flex items-center gap-2.5 text-orange font-semibold text-sm">
-                <span className="text-orange"><AsteriskIcon /></span>
-                Emergency Hotline: {contactInfo.emergencyHotline}
-              </span>
             </address>
           </div>
         </div>

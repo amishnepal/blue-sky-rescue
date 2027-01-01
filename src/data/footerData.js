@@ -5,5 +5,4 @@ export const contactInfo = {
   address: 'Kathmandu, Nepal',
   phone: '+977 9813112323',
   email: 'blueskyrescuenepal26@gmail.com',
-  emergencyHotline: '+977 980-XXXXXXX',
 };
