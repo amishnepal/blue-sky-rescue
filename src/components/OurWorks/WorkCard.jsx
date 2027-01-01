@@ -51,9 +51,12 @@ function PinIcon() {
   );
 }
 
-function WorkCard({ image, imageAlt, date, dateTime, location, title, description, services }) {
+function WorkCard({ image, imageAlt, date, dateTime, location, title, description, services, gallery, onCardClick }) {
   return (
-    <article className="group bg-white border border-border-light rounded-xl shadow-sm overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl">
+    <article
+      onClick={gallery ? onCardClick : undefined}
+      className={`group bg-white border border-border-light rounded-xl shadow-sm overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1.5 hover:shadow-xl ${gallery ? 'cursor-pointer' : ''}`}
+    >
       {/* Image */}
       <div className="w-full h-64 max-md:aspect-[16/10] max-md:h-auto overflow-hidden">
         <img

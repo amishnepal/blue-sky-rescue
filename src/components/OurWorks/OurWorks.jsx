@@ -1,7 +1,11 @@
+import { useState } from 'react';
 import WorkCard from './WorkCard';
+import WorkModal from './WorkModal';
 import { ourWorksData } from '../../data/ourWorksData';
 
 function OurWorks() {
+  const [activeWork, setActiveWork] = useState(null);
+
   return (
     <section
       id="our-works"
@@ -21,10 +25,14 @@ function OurWorks() {
 
         <div className="grid grid-cols-2 gap-8 max-md:grid-cols-1">
           {ourWorksData.map((work) => (
-            <WorkCard key={work.id} {...work} />
+            <WorkCard key={work.id} {...work} onCardClick={() => setActiveWork(work)} />
           ))}
         </div>
       </div>
+
+      {activeWork && activeWork.gallery && (
+        <WorkModal work={activeWork} onClose={() => setActiveWork(null)} />
+      )}
     </section>
   );
 }

@@ -1,5 +1,13 @@
 import ourWork1 from '../assets/our-work-1.png';
 import ourWork2 from '../assets/our-work-2.png';
+import bhotekoshi1 from '../assets/bhotekoshi-1.jpeg';
+import bhotekoshi2 from '../assets/bhotekoshi-2.jpeg';
+import bhotekoshi3 from '../assets/bhotekoshi-3.jpeg';
+import bhotekoshi4 from '../assets/bhotekoshi-4.jpeg';
+import bhotekoshi5 from '../assets/bhotekoshi-5.jpeg';
+import bhotekoshi6 from '../assets/bhotekoshi-6.jpeg';
+import bhotekoshi7 from '../assets/bhotekoshi-7.jpeg';
+import bhotekoshi8 from '../assets/bhotekoshi-8.mp4';
 
 export const ourWorksData = [
   {
@@ -33,5 +41,10 @@ export const ourWorksData = [
       { label: 'Evacuation', icon: 'boat' },
       { label: 'Relief Support', icon: 'handshake' },
     ],
+    gallery: {
+      images: [bhotekoshi1, bhotekoshi2, bhotekoshi3, bhotekoshi4, bhotekoshi5, bhotekoshi6, bhotekoshi7],
+      videos: [bhotekoshi8],
+      details: 'On 26 August 2026, the Bhotekoshi River surged to catastrophic levels following intense monsoon rainfall, devastating communities in Rasuwa and downstream districts. Blue Sky Rescue Nepal deployed teams within hours — conducting swift water rescues, evacuating stranded families, and setting up relief camps. Over 150 volunteers worked around the clock for 5 days, rescuing 200+ individuals and distributing essential supplies to 500+ affected families.',
+    },
   },
 ];
