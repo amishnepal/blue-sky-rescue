@@ -87,10 +87,13 @@ export default function Footer() {
                 <span className="text-blue-400"><LocationIcon /></span>
                 {contactInfo.address}
               </span>
-              <span className="flex items-center gap-2.5 text-gray-400 text-sm">
+              <a
+                href={`tel:${contactInfo.phone}`}
+                className="flex items-center gap-2.5 text-gray-400 text-sm no-underline hover:text-white transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-orange focus-visible:outline-offset-2 focus-visible:rounded-sm"
+              >
                 <span className="text-blue-400"><PhoneIcon /></span>
                 {contactInfo.phone}
-              </span>
+              </a>
               <a
                 href={`mailto:${contactInfo.email}`}
                 className="flex items-center gap-2.5 text-gray-400 text-sm no-underline hover:text-white transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-orange focus-visible:outline-offset-2 focus-visible:rounded-sm"

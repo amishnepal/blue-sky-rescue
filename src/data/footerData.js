@@ -3,8 +3,7 @@ export const footerDescription =
 
 export const contactInfo = {
   address: 'Kathmandu, Nepal',
-  // TODO: Replace placeholder phone numbers before launch
-  phone: '+977 1-XXXXXXX',
-  email: 'contact@blueskyrescuenepal.org',
+  phone: '+977 9813112323',
+  email: 'blueskyrescuenepal26@gmail.com',
   emergencyHotline: '+977 980-XXXXXXX',
 };
