@@ -62,6 +62,8 @@ function WorkCard({ image, imageAlt, date, dateTime, location, title, descriptio
         <img
           src={image}
           alt={imageAlt}
+          width={640}
+          height={360}
           loading="lazy"
           className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
         />

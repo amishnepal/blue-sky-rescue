@@ -17,10 +17,10 @@ function OurWorks() {
           id="our-works-heading"
           className="font-heading text-4xl max-sm:text-3xl font-bold text-navy mb-3"
         >
-          Our Works
+          Our Rescue Operations
         </h2>
         <p className="text-gray-500 text-lg mb-10 max-sm:mb-8 max-w-[640px]">
-          Real rescue operations and disaster relief missions led by our trained volunteers across Nepal.
+          Real search and rescue operations and disaster relief missions led by our trained volunteers across Nepal.
         </p>
 
         <div className="grid grid-cols-2 gap-8 max-md:grid-cols-1">

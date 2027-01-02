@@ -54,7 +54,7 @@ function Navbar() {
 
         {/* Logo */}
         <a href="#home" className="flex items-center gap-2 shrink-0 no-underline" onClick={() => handleLinkClick('#home')}>
-          <img src={bsrnLogo} alt="Blue Sky Rescue Nepal logo" className="w-10 h-10 shrink-0 max-lg:w-9 max-lg:h-9 max-sm:w-[34px] max-sm:h-[34px] object-contain" />
+          <img src={bsrnLogo} alt="Blue Sky Rescue Nepal logo" width={40} height={40} className="w-10 h-10 shrink-0 max-lg:w-9 max-lg:h-9 max-sm:w-[34px] max-sm:h-[34px] object-contain" />
           <span className="font-heading text-lg font-semibold text-navy whitespace-nowrap leading-tight max-lg:text-[17px] max-sm:text-[16px] max-[379px]:text-sm">
             Blue Sky Rescue Nepal
           </span>

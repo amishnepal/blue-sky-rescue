@@ -38,7 +38,7 @@ export default function Footer() {
           {/* Column 1 — Brand */}
           <div className="max-w-[440px]">
             <a href="#home" className="inline-flex items-center gap-2 no-underline mb-5">
-              <img src={bsrnLogo} alt="Blue Sky Rescue Nepal logo" className="w-10 h-10 shrink-0 object-contain" />
+              <img src={bsrnLogo} alt="Blue Sky Rescue Nepal logo" width={40} height={40} className="w-10 h-10 shrink-0 object-contain" />
               <span className="font-heading text-lg font-semibold text-white">
                 Blue Sky Rescue Nepal
               </span>
