@@ -1,0 +1,5 @@
+name = "blue-sky-rescue"
+compatibility_date = "2027-01-02"
+
+[assets]
+directory = "./dist"
