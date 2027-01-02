@@ -34,16 +34,16 @@ function StatCard({ icon, value, suffix, label, started }) {
   const displayed = useCountUp(value, started);
 
   return (
-    <div className="flex items-center gap-4 bg-white border border-border-light rounded-[10px] shadow-sm px-6 py-5 h-[100px]">
+    <div className="flex items-center gap-3 sm:gap-4 bg-white border border-border-light rounded-[10px] shadow-sm px-4 sm:px-6 py-5 h-[100px]">
       {/* Icon */}
-      <div className="shrink-0 w-12 h-12 rounded-lg bg-[#E8F0FE] text-navy flex items-center justify-center">
+      <div className="shrink-0 w-10 h-10 sm:w-12 sm:h-12 rounded-lg bg-[#E8F0FE] text-navy flex items-center justify-center">
         {icons[icon]}
       </div>
 
       {/* Number + label */}
       <div className="min-w-0">
         <p
-          className="font-heading text-[28px] font-bold leading-tight text-navy tabular-nums"
+          className="font-heading text-[22px] sm:text-[28px] font-bold leading-tight text-navy tabular-nums"
           aria-live="off"
           aria-atomic="true"
         >
