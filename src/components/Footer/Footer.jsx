@@ -1,6 +1,6 @@
 import { navLinks } from '../../data/navLinks';
 import { footerDescription, contactInfo } from '../../data/footerData';
-import bsrnLogo from '../../assets/bsrn-logo.png';
+import bsrnLogo from '../../assets/bsrn-logo.webp';
 
 function LocationIcon() {
   return (

@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { navLinks } from '../../data/navLinks';
-import bsrnLogo from '../../assets/bsrn-logo.png';
+import bsrnLogo from '../../assets/bsrn-logo.webp';
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);

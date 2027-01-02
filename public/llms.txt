@@ -4,12 +4,12 @@
 
 ## About
 
-Blue Sky Rescue Nepal was founded in 2026 to protect lives and strengthen community resilience across Nepal. We respond to earthquakes, floods, landslides, and other natural disasters with rapid deployment teams, medical first responders, and relief distribution volunteers.
+- [Home](https://blueskyrescue.org.np/): Main website of Blue Sky Rescue Nepal with information about our rescue operations, volunteer program, and organizational documents.
 
 ## Key Operations
 
-- Nepal Earthquake 2015 — Search and rescue, medical aid, and relief distribution in Gorkha and surrounding districts
-- Bhote Koshi Flood 2026 — Emergency flood rescue, evacuation, and humanitarian relief along the Bhote Koshi River in Rasuwa
+- Nepal Earthquake 2015: Search and rescue, medical aid, and relief distribution in Gorkha and surrounding districts after the 7.8 magnitude earthquake.
+- Bhote Koshi Flood 2026: Emergency flood rescue, evacuation, and humanitarian relief along the Bhote Koshi River in Rasuwa and downstream districts.
 
 ## Services
 
@@ -22,7 +22,7 @@ Blue Sky Rescue Nepal was founded in 2026 to protect lives and strengthen commun
 
 ## Contact
 
-- Website: https://www.blueskyrescue.org.np/
+- Website: https://blueskyrescue.org.np/
 - Email: blueskyrescuenepal26@gmail.com
 - Phone: +977 9813112323
 - Location: Kathmandu, Nepal

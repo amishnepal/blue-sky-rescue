@@ -1,6 +1,6 @@
 import Button from '../Button/Button';
 import { heroData } from '../../data/heroData';
-import heroImg from '../../assets/blue-sky-hero.png';
+import heroImg from '../../assets/blue-sky-hero.webp';
 
 function Hero() {
   const { heading, paragraph, primaryButton, secondaryButton } = heroData;
@@ -14,6 +14,7 @@ function Hero() {
           alt="Blue Sky Rescue Nepal volunteers on a mountain rescue mission"
           width={1920}
           height={1080}
+          fetchPriority="high"
           className="w-full h-full object-cover object-[center_30%] transition-transform duration-[8s] ease-out group-hover:scale-125"
         />
         <div className="absolute inset-0 bg-navy opacity-70" />

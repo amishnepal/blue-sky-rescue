@@ -2,7 +2,7 @@ function About() {
   return (
     <section
       id="about"
-      className="bg-white py-16 max-sm:py-10 scroll-mt-20"
+      className="bg-white py-16 max-sm:py-10 scroll-mt-20 min-h-[200px]"
       aria-labelledby="about-heading"
     >
       <div className="max-w-[1152px] mx-auto px-10 max-lg:px-6 max-sm:px-5">

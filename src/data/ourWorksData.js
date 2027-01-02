@@ -1,5 +1,5 @@
-import ourWork1 from '../assets/our-work-1.png';
-import ourWork2 from '../assets/our-work-2.png';
+import ourWork1 from '../assets/our-work-1.webp';
+import ourWork2 from '../assets/our-work-2.webp';
 import bhotekoshi1 from '../assets/bhotekoshi-1.jpeg';
 import bhotekoshi2 from '../assets/bhotekoshi-2.jpeg';
 import bhotekoshi3 from '../assets/bhotekoshi-3.jpeg';
