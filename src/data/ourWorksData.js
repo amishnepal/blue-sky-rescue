@@ -48,7 +48,7 @@ export const ourWorksData = [
     gallery: {
       images: [bhotekoshi1, bhotekoshi2, bhotekoshi3, bhotekoshi4, bhotekoshi5, bhotekoshi6, bhotekoshi7, bhotekoshi8img, bhotekoshi9, bhotekoshi10],
       videos: [bhotekoshiVideo1, bhotekoshiVideo2],
-      details: 'On 26 August 2026, the Bhote Koshi River surged to catastrophic levels following intense monsoon rainfall, devastating communities in Rasuwa and downstream districts. Blue Sky Rescue Nepal deployed teams within hours — conducting swift water rescues, evacuating stranded families, and setting up relief camps. Over 150 volunteers worked around the clock for 5 days, rescuing 200+ individuals and distributing essential supplies to 500+ affected families.',
+      details: 'On 26 August 2026, the Bhote Koshi River surged to catastrophic levels following intense monsoon rainfall, devastating communities in Rasuwa and downstream districts. Blue Sky Rescue Nepal deployed teams within hours — conducting swift water rescues, evacuating stranded families, and setting up relief camps. Volunteers worked around the clock for 5 days, rescuing 200+ individuals and distributing essential supplies to 500+ affected families.',
     },
   },
 ];
