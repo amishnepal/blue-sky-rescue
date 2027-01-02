@@ -58,7 +58,7 @@ export default function Footer() {
                 <li key={link.label}>
                   <a
                     href={link.href}
-                    className="text-gray-400 text-sm no-underline hover:text-white transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-orange focus-visible:outline-offset-2 focus-visible:rounded-sm inline-block min-h-[40px] sm:min-h-0 leading-[40px] sm:leading-normal"
+                    className="text-gray-400 text-sm no-underline hover:text-white transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-orange focus-visible:outline-offset-2 focus-visible:rounded-sm inline-block py-1.5 sm:py-0"
                   >
                     {link.label}
                   </a>
