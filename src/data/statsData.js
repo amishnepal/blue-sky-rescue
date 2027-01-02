@@ -12,7 +12,7 @@ export const statsData = [
   {
     id: 'missions',
     label: 'Missions',
-    value: 120,
+    value: 200,
     suffix: '+',
     icon: 'missions',
   },
