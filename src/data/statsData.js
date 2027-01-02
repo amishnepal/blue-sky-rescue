@@ -5,7 +5,7 @@ export const statsData = [
   {
     id: 'volunteers',
     label: 'Volunteers',
-    value: 250,
+    value: 100,
     suffix: '+',
     icon: 'volunteers',
   },
